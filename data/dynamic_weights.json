@@ -37,34 +37,34 @@
         "NIKKEI": {
             "weights": {
                 "front": {
-                    "market": 0.2579,
-                    "stat": 0.2382,
-                    "math": 0.2298,
-                    "ai": 0.2741
+                    "market": 0.2587,
+                    "stat": 0.2306,
+                    "math": 0.2369,
+                    "ai": 0.2738
                 },
                 "back": {
-                    "market": 0.2807,
-                    "stat": 0.2015,
-                    "math": 0.296,
-                    "ai": 0.2219
+                    "market": 0.2857,
+                    "stat": 0.2094,
+                    "math": 0.2971,
+                    "ai": 0.2078
                 }
             },
             "performance": {
                 "market": {
-                    "front": 47.9,
-                    "back": 51.4
+                    "front": 48.1,
+                    "back": 53.6
                 },
                 "stat": {
-                    "front": 44.3,
-                    "back": 36.9
+                    "front": 42.9,
+                    "back": 39.3
                 },
                 "math": {
-                    "front": 42.7,
-                    "back": 54.2
+                    "front": 44.1,
+                    "back": 55.7
                 },
                 "ai": {
                     "front": 50.9,
-                    "back": 40.6
+                    "back": 39.0
                 }
             }
         },
@@ -173,34 +173,34 @@
         "HANGSENG": {
             "weights": {
                 "front": {
-                    "market": 0.2428,
-                    "stat": 0.2521,
-                    "math": 0.265,
-                    "ai": 0.2401
+                    "market": 0.239,
+                    "stat": 0.2541,
+                    "math": 0.2666,
+                    "ai": 0.2403
                 },
                 "back": {
-                    "market": 0.2089,
-                    "stat": 0.2855,
-                    "math": 0.2916,
-                    "ai": 0.214
+                    "market": 0.216,
+                    "stat": 0.2846,
+                    "math": 0.2884,
+                    "ai": 0.2109
                 }
             },
             "performance": {
                 "market": {
-                    "front": 52.5,
-                    "back": 41.3
+                    "front": 50.1,
+                    "back": 42.3
                 },
                 "stat": {
-                    "front": 54.5,
-                    "back": 56.4
+                    "front": 53.3,
+                    "back": 55.7
                 },
                 "math": {
-                    "front": 57.3,
-                    "back": 57.6
+                    "front": 55.9,
+                    "back": 56.5
                 },
                 "ai": {
-                    "front": 51.9,
-                    "back": 42.3
+                    "front": 50.4,
+                    "back": 41.3
                 }
             }
         },
