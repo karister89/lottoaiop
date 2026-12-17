@@ -1,31 +1,31 @@
 {
     "portfolio": {
         "30d": {
-            "profit": 4800.0,
-            "invested": 6600.0,
-            "wins": 114
+            "profit": 5000.0,
+            "invested": 7200.0,
+            "wins": 122
         },
         "60d": {
-            "profit": 5200.0,
-            "invested": 13200.0,
-            "wins": 184
+            "profit": 4900.0,
+            "invested": 14400.0,
+            "wins": 193
         },
         "90d": {
-            "profit": 5800.0,
-            "invested": 19800.0,
-            "wins": 256
+            "profit": 5700.0,
+            "invested": 21600.0,
+            "wins": 273
         }
     },
     "markets": {
         "DAX": {
-            "last_date": "15/12/2026",
+            "last_date": "16/12/2026",
             "front": {
                 "pair": [
                     2,
-                    6
+                    3
                 ],
-                "bet_size": 50,
-                "status": "🟡 YELLOW",
+                "bet_size": 100,
+                "status": "🟢 GREEN",
                 "history": {
                     "30d": {
                         "profit": 400.0,
@@ -34,15 +34,15 @@
                         "invested": 600.0
                     },
                     "60d": {
-                        "profit": 1200.0,
-                        "win_rate": 40.0,
-                        "wins": 24,
+                        "profit": 500.0,
+                        "win_rate": 28.33,
+                        "wins": 17,
                         "invested": 1200.0
                     },
                     "90d": {
-                        "profit": 1100.0,
-                        "win_rate": 32.22,
-                        "wins": 29,
+                        "profit": 600.0,
+                        "win_rate": 26.67,
+                        "wins": 24,
                         "invested": 1800.0
                     }
                 }
@@ -62,9 +62,9 @@
                         "invested": 600.0
                     },
                     "60d": {
-                        "profit": 400.0,
-                        "win_rate": 26.67,
-                        "wins": 16,
+                        "profit": 500.0,
+                        "win_rate": 28.33,
+                        "wins": 17,
                         "invested": 1200.0
                     },
                     "90d": {
@@ -136,7 +136,7 @@
             }
         },
         "DJI": {
-            "last_date": "15/12/2026",
+            "last_date": "16/12/2026",
             "front": {
                 "pair": [
                     5,
@@ -146,9 +146,9 @@
                 "status": "🟡 YELLOW",
                 "history": {
                     "30d": {
-                        "profit": 400.0,
-                        "win_rate": 33.33,
-                        "wins": 10,
+                        "profit": 300.0,
+                        "win_rate": 30.0,
+                        "wins": 9,
                         "invested": 600.0
                     },
                     "60d": {
@@ -180,9 +180,9 @@
                         "invested": 600.0
                     },
                     "60d": {
-                        "profit": 300.0,
-                        "win_rate": 25.0,
-                        "wins": 15,
+                        "profit": 200.0,
+                        "win_rate": 23.33,
+                        "wins": 14,
                         "invested": 1200.0
                     },
                     "90d": {
@@ -195,31 +195,31 @@
             }
         },
         "SENSEX": {
-            "last_date": "15/12/2026",
+            "last_date": "16/12/2026",
             "front": {
                 "pair": [
                     0,
-                    7
+                    2
                 ],
-                "bet_size": 0,
-                "status": "🔴 RED (Bad Streak/Trend)",
+                "bet_size": 80,
+                "status": "🟡 YELLOW",
                 "history": {
                     "30d": {
-                        "profit": 400.0,
-                        "win_rate": 33.33,
-                        "wins": 10,
+                        "profit": 300.0,
+                        "win_rate": 30.0,
+                        "wins": 9,
                         "invested": 600.0
                     },
                     "60d": {
-                        "profit": 800.0,
-                        "win_rate": 33.33,
-                        "wins": 20,
+                        "profit": 500.0,
+                        "win_rate": 28.33,
+                        "wins": 17,
                         "invested": 1200.0
                     },
                     "90d": {
-                        "profit": 700.0,
-                        "win_rate": 27.78,
-                        "wins": 25,
+                        "profit": 500.0,
+                        "win_rate": 25.56,
+                        "wins": 23,
                         "invested": 1800.0
                     }
                 }
@@ -229,7 +229,7 @@
                     5,
                     9
                 ],
-                "bet_size": 80,
+                "bet_size": 50,
                 "status": "🟡 YELLOW",
                 "history": {
                     "30d": {
@@ -239,9 +239,9 @@
                         "invested": 600.0
                     },
                     "60d": {
-                        "profit": 700.0,
-                        "win_rate": 31.67,
-                        "wins": 19,
+                        "profit": 600.0,
+                        "win_rate": 30.0,
+                        "wins": 18,
                         "invested": 1200.0
                     },
                     "90d": {
@@ -431,14 +431,14 @@
             }
         },
         "FTSE": {
-            "last_date": "15/12/2026",
+            "last_date": "16/12/2026",
             "front": {
                 "pair": [
                     1,
                     8
                 ],
-                "bet_size": 100,
-                "status": "🟢 GREEN",
+                "bet_size": 80,
+                "status": "🟡 YELLOW",
                 "history": {
                     "30d": {
                         "profit": 300.0,
@@ -453,9 +453,9 @@
                         "invested": 1200.0
                     },
                     "90d": {
-                        "profit": 400.0,
-                        "win_rate": 24.44,
-                        "wins": 22,
+                        "profit": 300.0,
+                        "win_rate": 23.33,
+                        "wins": 21,
                         "invested": 1800.0
                     }
                 }
@@ -465,8 +465,8 @@
                     6,
                     7
                 ],
-                "bet_size": 100,
-                "status": "🟢 GREEN",
+                "bet_size": 80,
+                "status": "🟡 YELLOW",
                 "history": {
                     "30d": {
                         "profit": 500.0,
@@ -475,9 +475,9 @@
                         "invested": 600.0
                     },
                     "60d": {
-                        "profit": 400.0,
-                        "win_rate": 26.67,
-                        "wins": 16,
+                        "profit": 300.0,
+                        "win_rate": 25.0,
+                        "wins": 15,
                         "invested": 1200.0
                     },
                     "90d": {
