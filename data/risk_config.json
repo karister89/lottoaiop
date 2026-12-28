@@ -1,71 +1,5 @@
 {
     "markets": {
-        "SENSEX": {
-            "front": {
-                "p80_steps": {
-                    "15d": 28.0,
-                    "30d": 26.67,
-                    "60d": 25.0,
-                    "100d": 23.0
-                },
-                "min_winrate": 25.2,
-                "health": "🟢 GREEN"
-            },
-            "back": {
-                "p80_steps": {
-                    "15d": 26.67,
-                    "30d": 26.67,
-                    "60d": 23.33,
-                    "100d": 24.0
-                },
-                "min_winrate": 24.87,
-                "health": "🟡 YELLOW"
-            }
-        },
-        "DJI": {
-            "front": {
-                "p80_steps": {
-                    "15d": 28.0,
-                    "30d": 26.67,
-                    "60d": 23.33,
-                    "100d": 24.0
-                },
-                "min_winrate": 25.0,
-                "health": "🟡 YELLOW"
-            },
-            "back": {
-                "p80_steps": {
-                    "15d": 26.67,
-                    "30d": 26.67,
-                    "60d": 23.33,
-                    "100d": 23.0
-                },
-                "min_winrate": 24.57,
-                "health": "🟡 YELLOW"
-            }
-        },
-        "TPE": {
-            "front": {
-                "p80_steps": {
-                    "15d": 26.67,
-                    "30d": 26.67,
-                    "60d": 23.33,
-                    "100d": 23.0
-                },
-                "min_winrate": 24.57,
-                "health": "🟡 YELLOW"
-            },
-            "back": {
-                "p80_steps": {
-                    "15d": 28.0,
-                    "30d": 30.0,
-                    "60d": 25.0,
-                    "100d": 22.2
-                },
-                "min_winrate": 25.96,
-                "health": "🟢 GREEN"
-            }
-        },
         "FTSE": {
             "front": {
                 "p80_steps": {
@@ -85,28 +19,6 @@
                     "100d": 22.0
                 },
                 "min_winrate": 23.07,
-                "health": "🟡 YELLOW"
-            }
-        },
-        "DAX": {
-            "front": {
-                "p80_steps": {
-                    "15d": 26.67,
-                    "30d": 27.33,
-                    "60d": 25.0,
-                    "100d": 24.0
-                },
-                "min_winrate": 25.57,
-                "health": "🟡 YELLOW"
-            },
-            "back": {
-                "p80_steps": {
-                    "15d": 26.67,
-                    "30d": 24.0,
-                    "60d": 25.0,
-                    "100d": 23.0
-                },
-                "min_winrate": 24.27,
                 "health": "🟡 YELLOW"
             }
         },
@@ -132,6 +44,50 @@
                 "health": "🟡 YELLOW"
             }
         },
+        "DJI": {
+            "front": {
+                "p80_steps": {
+                    "15d": 28.0,
+                    "30d": 26.67,
+                    "60d": 23.33,
+                    "100d": 24.0
+                },
+                "min_winrate": 25.0,
+                "health": "🟡 YELLOW"
+            },
+            "back": {
+                "p80_steps": {
+                    "15d": 26.67,
+                    "30d": 26.67,
+                    "60d": 23.33,
+                    "100d": 23.0
+                },
+                "min_winrate": 24.57,
+                "health": "🟡 YELLOW"
+            }
+        },
+        "DAX": {
+            "front": {
+                "p80_steps": {
+                    "15d": 26.67,
+                    "30d": 27.33,
+                    "60d": 25.0,
+                    "100d": 24.0
+                },
+                "min_winrate": 25.57,
+                "health": "🟡 YELLOW"
+            },
+            "back": {
+                "p80_steps": {
+                    "15d": 26.67,
+                    "30d": 24.0,
+                    "60d": 25.0,
+                    "100d": 23.0
+                },
+                "min_winrate": 24.27,
+                "health": "🟡 YELLOW"
+            }
+        },
         "SHE": {
             "front": {
                 "p80_steps": {
@@ -151,6 +107,50 @@
                     "100d": 22.2
                 },
                 "min_winrate": 23.93,
+                "health": "🟡 YELLOW"
+            }
+        },
+        "TPE": {
+            "front": {
+                "p80_steps": {
+                    "15d": 26.67,
+                    "30d": 26.67,
+                    "60d": 23.33,
+                    "100d": 23.0
+                },
+                "min_winrate": 24.57,
+                "health": "🟡 YELLOW"
+            },
+            "back": {
+                "p80_steps": {
+                    "15d": 28.0,
+                    "30d": 30.0,
+                    "60d": 25.0,
+                    "100d": 22.2
+                },
+                "min_winrate": 25.96,
+                "health": "🟢 GREEN"
+            }
+        },
+        "SENSEX": {
+            "front": {
+                "p80_steps": {
+                    "15d": 28.0,
+                    "30d": 26.67,
+                    "60d": 25.0,
+                    "100d": 23.0
+                },
+                "min_winrate": 25.2,
+                "health": "🟢 GREEN"
+            },
+            "back": {
+                "p80_steps": {
+                    "15d": 26.67,
+                    "30d": 26.67,
+                    "60d": 23.33,
+                    "100d": 24.0
+                },
+                "min_winrate": 24.87,
                 "health": "🟡 YELLOW"
             }
         },
