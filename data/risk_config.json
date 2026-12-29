@@ -26,11 +26,11 @@
             "front": {
                 "p80_steps": {
                     "15d": 28.0,
-                    "30d": 26.67,
+                    "30d": 27.33,
                     "60d": 25.33,
                     "100d": 24.0
                 },
-                "min_winrate": 25.6,
+                "min_winrate": 25.8,
                 "health": "🟡 YELLOW"
             },
             "back": {
@@ -47,12 +47,12 @@
         "DJI": {
             "front": {
                 "p80_steps": {
-                    "15d": 28.0,
+                    "15d": 26.67,
                     "30d": 26.67,
-                    "60d": 23.33,
+                    "60d": 23.67,
                     "100d": 24.0
                 },
-                "min_winrate": 25.0,
+                "min_winrate": 24.97,
                 "health": "🟡 YELLOW"
             },
             "back": {
@@ -70,11 +70,11 @@
             "front": {
                 "p80_steps": {
                     "15d": 26.67,
-                    "30d": 27.33,
+                    "30d": 26.67,
                     "60d": 25.0,
-                    "100d": 24.0
+                    "100d": 24.2
                 },
-                "min_winrate": 25.57,
+                "min_winrate": 25.43,
                 "health": "🟡 YELLOW"
             },
             "back": {
@@ -94,20 +94,20 @@
                     "15d": 28.0,
                     "30d": 26.67,
                     "60d": 23.33,
-                    "100d": 23.2
+                    "100d": 23.0
                 },
-                "min_winrate": 24.76,
-                "health": "🟡 YELLOW"
+                "min_winrate": 24.7,
+                "health": "🟢 GREEN"
             },
             "back": {
                 "p80_steps": {
-                    "15d": 26.67,
+                    "15d": 28.0,
                     "30d": 23.33,
                     "60d": 25.33,
-                    "100d": 22.2
+                    "100d": 23.0
                 },
-                "min_winrate": 23.93,
-                "health": "🟡 YELLOW"
+                "min_winrate": 24.3,
+                "health": "🟢 GREEN"
             }
         },
         "TPE": {
@@ -116,19 +116,19 @@
                     "15d": 26.67,
                     "30d": 26.67,
                     "60d": 23.33,
-                    "100d": 23.0
+                    "100d": 22.2
                 },
-                "min_winrate": 24.57,
+                "min_winrate": 24.33,
                 "health": "🟡 YELLOW"
             },
             "back": {
                 "p80_steps": {
                     "15d": 28.0,
-                    "30d": 30.0,
+                    "30d": 27.33,
                     "60d": 25.0,
-                    "100d": 22.2
+                    "100d": 23.0
                 },
-                "min_winrate": 25.96,
+                "min_winrate": 25.4,
                 "health": "🟢 GREEN"
             }
         },
@@ -138,10 +138,10 @@
                     "15d": 28.0,
                     "30d": 26.67,
                     "60d": 25.0,
-                    "100d": 23.0
+                    "100d": 24.0
                 },
-                "min_winrate": 25.2,
-                "health": "🟢 GREEN"
+                "min_winrate": 25.5,
+                "health": "🟡 YELLOW"
             },
             "back": {
                 "p80_steps": {
@@ -157,22 +157,22 @@
         "NIKKEI": {
             "front": {
                 "p80_steps": {
-                    "15d": 28.0,
+                    "15d": 26.67,
+                    "30d": 24.0,
+                    "60d": 23.67,
+                    "100d": 23.0
+                },
+                "min_winrate": 23.87,
+                "health": "🟡 YELLOW"
+            },
+            "back": {
+                "p80_steps": {
+                    "15d": 26.67,
                     "30d": 26.67,
                     "60d": 23.33,
                     "100d": 23.0
                 },
-                "min_winrate": 24.7,
-                "health": "🟢 GREEN"
-            },
-            "back": {
-                "p80_steps": {
-                    "15d": 28.0,
-                    "30d": 26.67,
-                    "60d": 23.67,
-                    "100d": 24.0
-                },
-                "min_winrate": 25.1,
+                "min_winrate": 24.57,
                 "health": "🟡 YELLOW"
             }
         }
