@@ -3,27 +3,27 @@
         "FTSE": {
             "front": {
                 "pair": [
-                    3,
-                    8
+                    1,
+                    3
+                ],
+                "win_rate": 30.0,
+                "profit_30d": 300,
+                "streak": 5,
+                "bet_size": 0,
+                "status": "🔴 RED (Bad Streak/Trend)",
+                "score": 1.226
+            },
+            "back": {
+                "pair": [
+                    2,
+                    4
                 ],
                 "win_rate": 33.33333333333333,
                 "profit_30d": 400,
                 "streak": 4,
                 "bet_size": 0,
                 "status": "🔴 RED (Bad Streak/Trend)",
-                "score": 0.945
-            },
-            "back": {
-                "pair": [
-                    2,
-                    7
-                ],
-                "win_rate": 36.666666666666664,
-                "profit_30d": 500,
-                "streak": 1,
-                "bet_size": 80,
-                "status": "🟡 YELLOW",
-                "score": 1.458
+                "score": 1.763
             },
             "last_update": "V3-Streak-Guard"
         },
@@ -57,15 +57,15 @@
         "DJI": {
             "front": {
                 "pair": [
-                    5,
-                    7
+                    7,
+                    9
                 ],
-                "win_rate": 26.666666666666668,
-                "profit_30d": 200,
+                "win_rate": 30.0,
+                "profit_30d": 300,
                 "streak": 0,
                 "bet_size": 100,
                 "status": "🟢 GREEN",
-                "score": 1.533
+                "score": 1.278
             },
             "back": {
                 "pair": [
@@ -74,10 +74,10 @@
                 ],
                 "win_rate": 33.33333333333333,
                 "profit_30d": 400,
-                "streak": 0,
+                "streak": 1,
                 "bet_size": 80,
                 "status": "🟡 YELLOW",
-                "score": 0.921
+                "score": 1.18
             },
             "last_update": "V3-Streak-Guard"
         },
@@ -116,22 +116,22 @@
                 ],
                 "win_rate": 36.666666666666664,
                 "profit_30d": 500,
-                "streak": 3,
+                "streak": 4,
                 "bet_size": 0,
                 "status": "🔴 RED (Bad Streak/Trend)",
-                "score": 1.758
+                "score": 1.224
             },
             "back": {
                 "pair": [
                     6,
-                    8
+                    7
                 ],
                 "win_rate": 30.0,
                 "profit_30d": 300,
                 "streak": 0,
                 "bet_size": 100,
                 "status": "🟢 GREEN",
-                "score": 1.271
+                "score": 1.27
             },
             "last_update": "V3-Streak-Guard"
         },
@@ -141,24 +141,24 @@
                     0,
                     2
                 ],
-                "win_rate": 33.33333333333333,
-                "profit_30d": 400,
-                "streak": 3,
-                "bet_size": 0,
-                "status": "🔴 RED (Bad Streak/Trend)",
-                "score": 1.463
+                "win_rate": 36.666666666666664,
+                "profit_30d": 500,
+                "streak": 0,
+                "bet_size": 100,
+                "status": "🟢 GREEN",
+                "score": 1.455
             },
             "back": {
                 "pair": [
                     1,
                     9
                 ],
-                "win_rate": 43.333333333333336,
-                "profit_30d": 700,
-                "streak": 0,
-                "bet_size": 100,
-                "status": "🟢 GREEN",
-                "score": 1.449
+                "win_rate": 40.0,
+                "profit_30d": 600,
+                "streak": 1,
+                "bet_size": 80,
+                "status": "🟡 YELLOW",
+                "score": 0.973
             },
             "last_update": "V3-Streak-Guard"
         },
@@ -168,24 +168,24 @@
                     2,
                     5
                 ],
-                "win_rate": 30.0,
-                "profit_30d": 300,
-                "streak": 3,
-                "bet_size": 0,
-                "status": "🔴 RED (Bad Streak/Trend)",
-                "score": 1.453
+                "win_rate": 33.33333333333333,
+                "profit_30d": 400,
+                "streak": 0,
+                "bet_size": 100,
+                "status": "🟢 GREEN",
+                "score": 1.46
             },
             "back": {
                 "pair": [
                     5,
                     9
                 ],
-                "win_rate": 36.666666666666664,
-                "profit_30d": 500,
-                "streak": 4,
+                "win_rate": 33.33333333333333,
+                "profit_30d": 400,
+                "streak": 5,
                 "bet_size": 0,
                 "status": "🔴 RED (Bad Streak/Trend)",
-                "score": 1.286
+                "score": 1.269
             },
             "last_update": "V3-Streak-Guard"
         },
