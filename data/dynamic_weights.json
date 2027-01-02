@@ -1,107 +1,5 @@
 {
     "markets": {
-        "FTSE": {
-            "weights": {
-                "front": {
-                    "market": 0.2265,
-                    "stat": 0.2294,
-                    "math": 0.2634,
-                    "ai": 0.2806
-                },
-                "back": {
-                    "market": 0.2369,
-                    "stat": 0.2564,
-                    "math": 0.3035,
-                    "ai": 0.2032
-                }
-            },
-            "performance": {
-                "market": {
-                    "front": 47.0,
-                    "back": 43.4
-                },
-                "stat": {
-                    "front": 47.6,
-                    "back": 46.9
-                },
-                "math": {
-                    "front": 54.7,
-                    "back": 55.6
-                },
-                "ai": {
-                    "front": 58.3,
-                    "back": 37.2
-                }
-            }
-        },
-        "HANGSENG": {
-            "weights": {
-                "front": {
-                    "market": 0.2475,
-                    "stat": 0.3152,
-                    "math": 0.2268,
-                    "ai": 0.2106
-                },
-                "back": {
-                    "market": 0.2452,
-                    "stat": 0.2644,
-                    "math": 0.2872,
-                    "ai": 0.2032
-                }
-            },
-            "performance": {
-                "market": {
-                    "front": 48.9,
-                    "back": 41.3
-                },
-                "stat": {
-                    "front": 62.3,
-                    "back": 44.5
-                },
-                "math": {
-                    "front": 44.8,
-                    "back": 48.4
-                },
-                "ai": {
-                    "front": 41.6,
-                    "back": 34.2
-                }
-            }
-        },
-        "DJI": {
-            "weights": {
-                "front": {
-                    "market": 0.2291,
-                    "stat": 0.2805,
-                    "math": 0.2316,
-                    "ai": 0.2588
-                },
-                "back": {
-                    "market": 0.2275,
-                    "stat": 0.18,
-                    "math": 0.3236,
-                    "ai": 0.269
-                }
-            },
-            "performance": {
-                "market": {
-                    "front": 44.4,
-                    "back": 46.3
-                },
-                "stat": {
-                    "front": 54.4,
-                    "back": 36.6
-                },
-                "math": {
-                    "front": 44.9,
-                    "back": 65.8
-                },
-                "ai": {
-                    "front": 50.2,
-                    "back": 54.7
-                }
-            }
-        },
         "DAX": {
             "weights": {
                 "front": {
@@ -133,6 +31,40 @@
                 "ai": {
                     "front": 47.1,
                     "back": 56.7
+                }
+            }
+        },
+        "HANGSENG": {
+            "weights": {
+                "front": {
+                    "market": 0.243,
+                    "stat": 0.3179,
+                    "math": 0.2228,
+                    "ai": 0.2163
+                },
+                "back": {
+                    "market": 0.2374,
+                    "stat": 0.2657,
+                    "math": 0.2866,
+                    "ai": 0.2103
+                }
+            },
+            "performance": {
+                "market": {
+                    "front": 49.4,
+                    "back": 41.3
+                },
+                "stat": {
+                    "front": 64.6,
+                    "back": 46.2
+                },
+                "math": {
+                    "front": 45.3,
+                    "back": 49.9
+                },
+                "ai": {
+                    "front": 44.0,
+                    "back": 36.6
                 }
             }
         },
@@ -170,71 +102,105 @@
                 }
             }
         },
-        "TPE": {
+        "DJI": {
             "weights": {
                 "front": {
-                    "market": 0.2128,
-                    "stat": 0.242,
-                    "math": 0.2904,
-                    "ai": 0.2548
+                    "market": 0.2291,
+                    "stat": 0.2805,
+                    "math": 0.2316,
+                    "ai": 0.2588
                 },
                 "back": {
-                    "market": 0.2535,
-                    "stat": 0.251,
-                    "math": 0.2778,
-                    "ai": 0.2178
+                    "market": 0.2275,
+                    "stat": 0.18,
+                    "math": 0.3236,
+                    "ai": 0.269
                 }
             },
             "performance": {
                 "market": {
-                    "front": 46.6,
-                    "back": 47.3
+                    "front": 44.4,
+                    "back": 46.3
                 },
                 "stat": {
-                    "front": 53.0,
-                    "back": 46.8
+                    "front": 54.4,
+                    "back": 36.6
                 },
                 "math": {
-                    "front": 63.6,
-                    "back": 51.8
+                    "front": 44.9,
+                    "back": 65.8
                 },
                 "ai": {
-                    "front": 55.8,
-                    "back": 40.6
+                    "front": 50.2,
+                    "back": 54.7
+                }
+            }
+        },
+        "FTSE": {
+            "weights": {
+                "front": {
+                    "market": 0.2265,
+                    "stat": 0.2294,
+                    "math": 0.2634,
+                    "ai": 0.2806
+                },
+                "back": {
+                    "market": 0.2369,
+                    "stat": 0.2564,
+                    "math": 0.3035,
+                    "ai": 0.2032
+                }
+            },
+            "performance": {
+                "market": {
+                    "front": 47.0,
+                    "back": 43.4
+                },
+                "stat": {
+                    "front": 47.6,
+                    "back": 46.9
+                },
+                "math": {
+                    "front": 54.7,
+                    "back": 55.6
+                },
+                "ai": {
+                    "front": 58.3,
+                    "back": 37.2
                 }
             }
         },
         "SENSEX": {
             "weights": {
                 "front": {
-                    "market": 0.2418,
-                    "stat": 0.218,
-                    "math": 0.2719,
-                    "ai": 0.2683
+                    "market": 0.2394,
+                    "stat": 0.2085,
+                    "math": 0.2748,
+                    "ai": 0.2772
                 },
                 "back": {
-                    "market": 0.2382,
-                    "stat": 0.2795,
-                    "math": 0.2484,
-                    "ai": 0.234
+                    "market": 0.2481,
+                    "stat": 0.2829,
+                    "math": 0.2523,
+                    "ai": 0.2167
                 }
             },
             "performance": {
                 "market": {
-                    "front": 49.0,
-                    "back": 47.3
+                    "front": 48.0,
+                    "back": 50.2
                 },
                 "stat": {
-                    "front": 44.2,
-                    "back": 55.5
+                    "front": 41.8,
+                    "back": 57.2
                 },
                 "math": {
                     "front": 55.1,
-                    "back": 49.3
+                    "back": 51.0
                 },
                 "ai": {
-                    "front": 54.4,
-                    "back": 46.5
+                    "front": 55.6,
+                    "back": 43.8
                 }
             }
         },
@@ -269,6 +235,40 @@
                 "ai": {
                     "front": 43.9,
                     "back": 48.6
+                }
+            }
+        },
+        "TPE": {
+            "weights": {
+                "front": {
+                    "market": 0.2128,
+                    "stat": 0.242,
+                    "math": 0.2904,
+                    "ai": 0.2548
+                },
+                "back": {
+                    "market": 0.2535,
+                    "stat": 0.251,
+                    "math": 0.2778,
+                    "ai": 0.2178
+                }
+            },
+            "performance": {
+                "market": {
+                    "front": 46.6,
+                    "back": 47.3
+                },
+                "stat": {
+                    "front": 53.0,
+                    "back": 46.8
+                },
+                "math": {
+                    "front": 63.6,
+                    "back": 51.8
+                },
+                "ai": {
+                    "front": 55.8,
+                    "back": 40.6
                 }
             }
         }
